@@ -1,0 +1,101 @@
+text,category,priority
+Please complete the project report today,Work,High
+Happy birthday have a wonderful day,Personal,Low
+Get 50 percent discount today,Promotions,Low
+Your bank payment is overdue,Finance,High
+My application is crashing,Support,High
+Meeting scheduled for tomorrow,Work,Normal
+Let's go for dinner tonight,Personal,Normal
+Congratulations you won a prize,Spam,Low
+Your account has suspicious activity,Finance,High
+Please check the production server immediately,Work,High
+Thank you for your help,Personal,Low
+Your support ticket is resolved,Support,Low
+Limited time shopping offer,Promotions,Low
+Your password needs to be reset,Support,Normal
+Submit the invoice before the deadline,Finance,High
+Can we meet this weekend,Personal,Normal
+Your subscription renewal is due,Finance,Normal
+Click here to claim free money,Spam,High
+Please review the presentation,Work,Normal
+Your issue has been escalated,Support,High
+Please review the Q4 project roadmap before tomorrow's standup meeting.,Work,High
+Client requested urgent changes to the API authentication module by EOD.,Work,High
+Reminder: Submit your weekly timesheet and sprint progress report today.,Work,Medium
+Let's sync up at 3 PM to discuss the deployment pipeline and server logs.,Work,Medium
+Sharing the notes from today's product architecture brainstorming session.,Work,Low
+Can you share the updated Figma wireframes for the dashboard redesign?,Work,Medium
+"Production database latency spiked above 500ms, investigating immediately.",Work,High
+Quarterly performance review schedule has been shared on the HR portal.,Work,Low
+Please approve the pull request for the payment gateway hotfix.,Work,High
+Team lunch is planned for Friday at 1 PM to celebrate the release.,Work,Low
+Deadline for submitting the client proposal draft is tomorrow morning.,Work,High
+Updated onboarding documentation is now available in the shared drive.,Work,Low
+Need your sign-off on the staging environment test cases before release.,Work,Medium
+Board presentation slides need final numbers from the analytics team.,Work,High
+Monthly townhall meeting link and agenda attached for your reference.,Work,Low
+"Server SSL certificate expires in 48 hours, renew immediately to avoid downtime.",Work,High
+Could you look into the minor CSS alignment issue on the profile page?,Work,Low
+Vendor contract renewal needs legal review by the end of this week.,Work,Medium
+Your monthly credit card statement for October is now ready to view.,Finance,Medium
+"Alert: A transaction of $1,250.00 was debited from your checking account.",Finance,High
+Invoice #8842 for cloud hosting services is overdue. Please pay immediately.,Finance,High
+Your tax return filing receipt and acknowledgement form are attached.,Finance,Medium
+Salary slip for the current month has been credited and uploaded.,Finance,Low
+Suspicious login attempt detected on your online banking profile.,Finance,High
+Auto-debit of $49.99 for your annual software subscription succeeded.,Finance,Low
+Reminder: Home loan EMI payment is due in 3 days. Maintain sufficient balance.,Finance,High
+Your mutual fund SIP installment has been processed successfully.,Finance,Low
+Reimbursement claim #309 for travel expenses has been approved.,Finance,Medium
+Payment failed for your domain renewal. Update your billing card now.,Finance,High
+Annual dividend summary and capital gains statement for FY 2025-26.,Finance,Low
+GST invoice generated for your recent hardware purchase.,Finance,Low
+"Wire transfer of $5,000 received from international client.",Finance,Medium
+Notice: Minimum balance threshold breached in your savings account.,Finance,High
+Quarterly budget allocation report for engineering department attached.,Finance,Medium
+Ticket #49201: User unable to reset password due to expired verification link.,Support,High
+Thank you for contacting customer support. Your issue has been resolved.,Support,Low
+Escalation: Enterprise customer reporting 502 Bad Gateway errors on checkout.,Support,High
+We have received your refund request and will process it within 5 business days.,Support,Medium
+How would you rate your recent experience with our technical support team?,Support,Low
+Bug report: Mobile app crashes when uploading PDF files larger than 10MB.,Support,High
+Your warranty replacement order has been shipped. Tracking ID enclosed.,Support,Medium
+Account verification pending: Please upload a valid government ID.,Support,Medium
+Scheduled maintenance window on Sunday from 2 AM to 4 AM UTC.,Support,Low
+Follow-up on your open support ticket regarding webhook delivery delays.,Support,Medium
+Critical outage reported in US-East region affecting multiple customer accounts.,Support,High
+Your feedback helps us improve. Take this 2-minute customer survey.,Support,Low
+Two-factor authentication has been enabled on your account as requested.,Support,Low
+Customer complaint regarding double billing on subscription plan.,Support,High
+"Hey, are we still on for dinner tonight at 8 PM near downtown?",Personal,Medium
+Happy Birthday! Wishing you an amazing year ahead filled with success.,Personal,Low
+Mom called—please call her back as soon as you get free from work.,Personal,High
+Here are the photos from our weekend road trip to the mountains!,Personal,Low
+Flight itinerary confirmation for your upcoming family vacation in December.,Personal,High
+Doctor's appointment confirmed for tomorrow at 10:30 AM at City Clinic.,Personal,High
+Let's catch up over coffee this Saturday morning if you are around.,Personal,Low
+Don't forget to pick up groceries and birthday cake on your way home.,Personal,Medium
+Gym membership renewal reminder for next month.,Personal,Low
+Sharing the playlist I made for our upcoming workout sessions.,Personal,Low
+Urgent: Need your help with shifting luggage to the new apartment today.,Personal,High
+Book club meetup rescheduled to next Wednesday evening.,Personal,Low
+Flat 60% OFF on all winter fashion! Limited time weekend flash sale.,Promotions,Low
+Exclusive early access: Black Friday deals start tonight at midnight!,Promotions,Low
+Upgrade to Pro plan today and get 3 months completely free.,Promotions,Low
+Your $20 reward voucher is expiring tonight! Redeem before midnight.,Promotions,Low
+Top 10 AI tools you must try in 2026 — Weekly Tech Newsletter.,Promotions,Low
+Buy 1 Get 1 Free on all large pizzas! Order now with code PIZZA50.,Promotions,Low
+New arrivals in electronics: Smartwatches starting at just $99.,Promotions,Low
+Special student discount: Save 40% on cloud certifications this week.,Promotions,Low
+You left items in your shopping cart! Complete your order now.,Promotions,Low
+Join our free live webinar on mastering Python for Data Science.,Promotions,Low
+"CONGRATULATIONS! You have won $1,000,000 in the international lottery! Claim now!",Spam,Low
+Urgent: Your bank account will be suspended unless you click this link immediately.,Spam,Low
+"Earn $5,000 per week working from home with zero experience required!",Spam,Low
+Hot singles in your area are waiting to chat with you right now!,Spam,Low
+Secret crypto investment trick billionaires don't want you to know! Guaranteed 10x.,Spam,Low
+Claim your free iPhone 17 Pro Max today by filling out this quick form!,Spam,Low
+Final warning: Unclaimed inheritance funds of $4.5M waiting for transfer.,Spam,Low
+Lose 15 kg in 7 days with this miracle herbal pill! Order now.,Spam,Low
+Click here to verify your PayPal credentials or face permanent account lock.,Spam,Low
+Exclusive casino bonus! Deposit $10 and get $500 free spins instantly.,Spam,Low
